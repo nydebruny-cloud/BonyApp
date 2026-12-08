@@ -1,0 +1,6 @@
+{
+  "name": "TALATIO",
+  "description": "Plateforme de streaming cinéma VOD et bouquets IPTV en direct TALATIO FILM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

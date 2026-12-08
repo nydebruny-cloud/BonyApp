@@ -1,0 +1,174 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated TALATIO cloud user profile",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "User display name"
+        },
+        "email": {
+          "type": "string",
+          "description": "User email address from Google Sign-In"
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional user avatar URL"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp set via FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp set via FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["userId", "displayName", "createdAt"]
+    },
+    "CloudFavorite": {
+      "title": "CloudFavorite",
+      "description": "User favorite TV channel or VOD film synchronized to Firestore",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID"
+        },
+        "videoId": {
+          "type": "string",
+          "description": "Unique catalog video or live channel ID"
+        },
+        "title": {
+          "type": "string",
+          "description": "Optional display title snapshot"
+        },
+        "liveStream": {
+          "type": "boolean",
+          "description": "Whether the favorite is a live TV channel"
+        },
+        "addedAtEpochMs": {
+          "type": "integer",
+          "description": "Ordering timestamp in epoch milliseconds for yellow-star rank"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp via FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp via FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["userId", "videoId", "addedAtEpochMs", "createdAt"]
+    },
+    "CloudWatchProgress": {
+      "title": "CloudWatchProgress",
+      "description": "Playback resume position for VOD programs synchronized per user",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID"
+        },
+        "videoId": {
+          "type": "string",
+          "description": "Catalog video ID"
+        },
+        "positionMs": {
+          "type": "integer",
+          "description": "Playback position in milliseconds"
+        },
+        "durationMs": {
+          "type": "integer",
+          "description": "Total video duration in milliseconds"
+        },
+        "updatedAtEpochMs": {
+          "type": "integer",
+          "description": "Client sync timestamp in epoch milliseconds"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp via FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp via FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["userId", "videoId", "positionMs", "durationMs", "updatedAtEpochMs", "createdAt", "updatedAt"]
+    },
+    "CloudPlaylist": {
+      "title": "CloudPlaylist",
+      "description": "Custom or synced M3U/M3U8 IPTV playlist saved by the user",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID"
+        },
+        "sourceKey": {
+          "type": "string",
+          "description": "Deterministic playlist key"
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name of the playlist"
+        },
+        "url": {
+          "type": "string",
+          "description": "Source M3U/M3U8 URL"
+        },
+        "category": {
+          "type": "string",
+          "description": "Playlist category label"
+        },
+        "enabled": {
+          "type": "boolean",
+          "description": "Whether playlist is active"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp via FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp via FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["userId", "sourceKey", "name", "url", "category", "enabled", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile document scoped to authenticated owner"
+    },
+    "/users/{userId}/favorites/{favoriteId}": {
+      "schema": { "$ref": "#/entities/CloudFavorite" },
+      "description": "Per-user ordered yellow-star favorites for channels and films"
+    },
+    "/users/{userId}/watchProgress/{progressId}": {
+      "schema": { "$ref": "#/entities/CloudWatchProgress" },
+      "description": "Per-user VOD playback resume positions"
+    },
+    "/users/{userId}/playlists/{playlistId}": {
+      "schema": { "$ref": "#/entities/CloudPlaylist" },
+      "description": "Per-user custom M3U/M3U8 playlist configurations"
+    }
+  }
+}

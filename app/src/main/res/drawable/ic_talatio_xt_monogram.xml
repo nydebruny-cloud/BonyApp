@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle gold cinematic mist glow behind the XT monogram -->
+    <path android:pathData="M54,18 A36,36 0 1,1 53.9,18 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="56"
+                android:gradientRadius="38"
+                android:type="radial">
+                <item android:color="#40D4AF37" android:offset="0.0" />
+                <item android:color="#18F5C451" android:offset="0.55" />
+                <item android:color="#0006070A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper-right Crimson X shadow/back arm -->
+    <path
+        android:fillColor="#991B1B"
+        android:pathData="M50,24 L61,24 L42,54 L59,80 L48,80 L35,59 L23,80 L13,80 L30,52 L16,26 L27,26 L37,44 Z" />
+
+    <!-- Main 3D Beveled Crimson X (#DC2626 -> #B91C1C) -->
+    <path android:pathData="M18,26 L29,26 L39.5,45 L51,26 L61,26 L44.5,52.5 L62,80 L50.5,80 L39,60 L26.5,80 L16,80 L33.5,52.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="58"
+                android:endY="80"
+                android:startX="18"
+                android:startY="26"
+                android:type="linear">
+                <item android:color="#FFEF4444" android:offset="0.0" />
+                <item android:color="#FFDC2626" android:offset="0.45" />
+                <item android:color="#FF991B1B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bevel highlight on left edge of X -->
+    <path
+        android:fillColor="#38FFFFFF"
+        android:pathData="M18,26 L21.2,26 L36.5,52.5 L19.2,80 L16,80 L33.5,52.5 Z" />
+
+    <!-- Interlocking dark seam shadow under Blue T -->
+    <path
+        android:fillColor="#9006070A"
+        android:pathData="M42,27 L89,27 L84,38 L66,38 L66,84 L52,92 L52,38 L42,38 Z" />
+
+    <!-- Main 3D Beveled Royal Blue T (#2563EB -> #1D4ED8 -> #1E3A8A) -->
+    <path android:pathData="M44,27 L89,27 L83,37 L65,37 L65,83 L54,91 L54,37 L44,37 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="84"
+                android:endY="90"
+                android:startX="46"
+                android:startY="27"
+                android:type="linear">
+                <item android:color="#FF3B82F6" android:offset="0.0" />
+                <item android:color="#FF1D4ED8" android:offset="0.5" />
+                <item android:color="#FF1E3A8A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top bevel highlight on Royal Blue T -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M44,27 L89,27 L87.2,30 L44,30 Z" />
+</vector>

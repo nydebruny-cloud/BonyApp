@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="talatio_bg">#FF06070A</color>
+    <color name="talatio_surface">#FF0E1117</color>
+    <color name="talatio_surface_elevated">#FF161B26</color>
+    <color name="talatio_gold">#FFD4AF37</color>
+    <color name="talatio_amber">#FFF5C451</color>
+    <color name="talatio_crimson">#FFDC2626</color>
+    <color name="talatio_royal_blue">#FF1D4ED8</color>
+    <color name="talatio_success">#FF10B981</color>
+    <color name="talatio_text_primary">#FFF8FAFC</color>
+    <color name="talatio_text_muted">#FF94A3B8</color>
+</resources>

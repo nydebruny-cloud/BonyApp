@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Talatio" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/talatio_bg</item>
+    </style>
+
+    <style name="Theme.Talatio.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/talatio_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_talatio_xt_monogram</item>
+        <item name="postSplashScreenTheme">@style/Theme.Talatio</item>
+    </style>
+</resources>

@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">TALATIO</string>
+    <string name="brand_wordmark">TALATIO FILM</string>
+    <string name="brand_subtitle">Auteur Cinema &amp; 24/7 IPTV Bouquets</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_catalogue">Catalog</string>
+    <string name="nav_live_tv">Live TV</string>
+    <string name="nav_profile">My Space</string>
+    <string name="hero_activate_all">Activate all streams in 1 click</string>
+    <string name="hero_all_active">All streams are active</string>
+    <string name="hero_launch_film">Watch film</string>
+    <string name="badge_live_24_7">LIVE 24/7</string>
+    <string name="home_credits_mention">Conception &amp; Développement : Boniface-Gildas TEMBÉ, Villeurbanne 2026</string>
+
+    <!-- Playlists & Deduplication -->
+    <string name="playlists_title">M3U/M3U8 Playlists</string>
+    <string name="playlist_action_refresh">Refresh</string>
+    <string name="playlist_action_disable">Disable</string>
+    <string name="playlist_action_enable">Enable</string>
+    <string name="playlist_action_delete">Delete</string>
+    <string name="playlist_action_restore">Restore</string>
+    <string name="playlist_action_cancel">Cancel</string>
+    <string name="playlist_state_active">Active</string>
+    <string name="playlist_state_inactive">Inactive</string>
+    <string name="playlist_state_error">Error</string>
+    <string name="playlist_state_merged">Merged</string>
+
+    <!-- Diagnostics & Health -->
+    <string name="diagnostics_title">Duplicate Diagnostics</string>
+    <string name="diagnostics_empty">No duplicate logs recorded yet.</string>
+    <string name="health_title">Application Health</string>
+    <string name="health_memory_label">JVM Memory Used</string>
+    <string name="health_cache_label">Logo &amp; Image Cache</string>
+    <string name="health_clear_cache">Clear logo cache</string>
+    <string name="health_dead_channels">Unreachable channels</string>
+    <string name="health_refresh_cadence">Auto refresh (hours)</string>
+    <string name="health_channel_cap">Channel cap</string>
+    <string name="health_cast_toggle">DLNA / UPnP Casting</string>
+
+    <!-- DLNA / UPnP Casting -->
+    <string name="cast_button_desc">Cast to DLNA/UPnP TV or box</string>
+    <string name="cast_picker_title">Cast to TV / Box (DLNA)</string>
+    <string name="cast_wifi_required">Connect this device to a local Wi-Fi network to discover DLNA/UPnP TVs and boxes.</string>
+    <string name="cast_permission_required">Allow nearby Wi-Fi devices permission (never for location) to discover local TVs.</string>
+    <string name="cast_grant_permission">Allow Nearby Wi-Fi</string>
+    <string name="cast_discovering">Scanning for DLNA/UPnP TVs and boxes…</string>
+    <string name="cast_disabled_notice">Casting is disabled in My Space &gt; Health &amp; Casting.</string>
+    <string name="cast_screen_mirroring">Open system screen mirroring</string>
+    <string name="cast_return_local">Return to local player</string>
+
+    <!-- Favorites -->
+    <string name="favorites_tab_label">Favorites</string>
+    <string name="favorites_add_desc">Add to favorites</string>
+    <string name="favorites_remove_desc">Remove from favorites</string>
+    <string name="favorites_move_up_desc">Move up in favorites</string>
+    <string name="favorites_home_rail_title">My Favorite Channels &amp; Films</string>
+    <string name="favorites_empty_title">No favorite channels yet</string>
+    <string name="favorites_empty_subtitle">Tap the yellow star on any TV channel to add it here for quick access.</string>
+    <string name="favorites_browse_channels">Browse channels</string>
+</resources>
